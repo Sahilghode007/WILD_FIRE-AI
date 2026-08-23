@@ -10,7 +10,6 @@
 **WildfireAI** is an end-to-end decision-support system built for disaster management, environmental monitoring agencies, and local emergency response teams. It integrates real-time satellite thermal detections from **NASA FIRMS**, high-precision zero-key meteorological telemetry from **Open-Meteo API**, a **Random Forest ML Risk Classifier**, and tactical AI Incident Advisory.
 
 ---
-LIVE LINK : https://b676abe8934184.lhr.life
 
 ## 1. Real-Time Weather Integration (Open-Meteo API)
 
